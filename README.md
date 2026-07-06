@@ -1,4 +1,4 @@
- Employee Attrition Prediction
+### Employee Attrition Prediction
  ### Description
 
 Employee Attrition Prediction is an AI/ML-based system that predicts whether an employee is likely to leave the organization. The model analyzes employee data such as age, salary, experience, and job-related factors to estimate attrition risk.
