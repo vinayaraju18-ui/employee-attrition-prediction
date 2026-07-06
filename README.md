@@ -13,10 +13,10 @@ Attrition prediction using machine learning
 Uses trained model and scaler (.pkl files)
 Simple and user-friendly system
 ### Technologies Used
-Python
-Scikit-learn
-Pandas, NumPy
-Pickle
+.Python
+.Scikit-learn
+.Pandas, NumPy
+.Pickle
 ### Project Structure
 employee-attrition-prediction/
 │── dataset/
@@ -25,10 +25,10 @@ employee-attrition-prediction/
 │── requirements.txt
 │── README.md
 ### How to Run
-Clone the repository
-Install dependencies:
+1.Clone the repository
+2.Install dependencies:
 pip install -r requirements.txt
-Run the application:
+3.Run the application:
 python app.py
 ### Results
 
